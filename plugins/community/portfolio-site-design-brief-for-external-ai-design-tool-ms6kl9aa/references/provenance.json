@@ -1,0 +1,19 @@
+{
+  "candidateId": "d364e3bc-066e-431f-b5bb-d0f7f3aca927",
+  "projectId": "326959cb-9769-4cab-998a-a68188aa7995",
+  "runId": "5d02dae3-1c7c-49f0-b7ee-467c455f04bd",
+  "conversationId": "567805b8-9d42-4a45-9f49-a7781a0de249",
+  "provenance": {
+    "summary": "Detected from PORTFOLIO-README.md after a successful run.",
+    "detectedAt": 1785358861346
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "PORTFOLIO-README.md",
+      "label": "PORTFOLIO-README.md",
+      "size": 7432,
+      "copied": true
+    }
+  ]
+}
