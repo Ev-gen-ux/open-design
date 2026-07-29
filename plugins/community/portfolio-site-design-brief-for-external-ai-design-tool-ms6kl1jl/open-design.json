@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "portfolio-site-design-brief-for-external-ai-design-tool-ms6kl1jl",
+  "title": "Portfolio Site — Design Brief for External AI Design Tool",
+  "version": "0.1.0",
+  "description": "> Prompt written in English per workspace convention: instructions intended for third-party AI > tools/services are always in English regardless of the working language used elsewhere. > Paste the section below directly ",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
